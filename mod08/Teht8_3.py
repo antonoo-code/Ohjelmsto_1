@@ -31,4 +31,3 @@ def airport_distance_calc(code1, code2):
 print(f'Lentokenttien etäisyys on : {airport_distance_calc(Code_input1, Code_input2)} kilometriä.')
 
 
-
